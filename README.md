@@ -162,6 +162,33 @@ Five languages (en / es / pt-BR / ja / ru) through the fleet resolver, `carino-l
 
 **Related tools:** [Test](https://test.carino.systems/) · [Topo](https://topo.carino.systems/) · [Hardware](https://hardware.carino.systems/)
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install. To run a copy locally,
+serve this folder with `python3 -m http.server` and open http://localhost:8000/.
+
+The tests (`node --test tests/*.test.mjs`) need Node 20+ and nothing else, on any of the three:
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install nodejs
+```
+
+```
+# Debian / Ubuntu
+sudo apt install nodejs
+```
+
+```
+# macOS, Homebrew only
+brew install node
+```
+
+```
+# Windows
+winget install --id OpenJS.NodeJS.LTS
+```
+
 ## Licence
 
 AGPL-3.0-or-later — see [LICENSE](LICENSE).
