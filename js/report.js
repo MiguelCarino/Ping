@@ -567,10 +567,11 @@ function wrap(title, body, t) {
     <button type="button" data-l="basic" aria-pressed="true">${esc(t('Basic'))}</button>
     <button type="button" data-l="advanced" aria-pressed="false">${esc(t('Advanced'))}</button>
   </div>
-  <button type="button" class="print" onclick="window.print()">${esc(t('Print / Save as PDF'))}</button>
+  <button type="button" class="print" data-print>${esc(t('Print / Save as PDF'))}</button>
 </div>
 ${body}
 <script>
+// @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
 (function () {
   var K = 'ping.reportLevel', btns = document.querySelectorAll('[data-l]');
   function set(l) {
@@ -582,7 +583,9 @@ ${body}
   try { saved = localStorage.getItem(K); } catch (e) {}
   if (saved === 'advanced') set(saved);
   for (var i = 0; i < btns.length; i++) btns[i].onclick = function () { set(this.getAttribute('data-l')); };
+  document.querySelector('[data-print]').onclick = function () { window.print(); };
 })();
+// @license-end
 </script>
 </body>
 </html>`;

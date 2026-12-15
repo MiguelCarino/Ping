@@ -12,6 +12,7 @@
 
 const I18N = {
   es: {
+    'JavaScript licence information': 'Información de licencias de JavaScript',
     // Translation sweep: strings that stayed in English
     "More": "Más",
     "Mode": "Modo",
@@ -438,6 +439,7 @@ const I18N = {
   },
 
   'pt-BR': {
+    'JavaScript licence information': 'Informações de licença do JavaScript',
     // Translation sweep: strings that stayed in English
     "More": "Mais",
     "Mode": "Modo",
@@ -854,6 +856,7 @@ const I18N = {
   },
 
   ja: {
+    'JavaScript licence information': 'JavaScriptのライセンス情報',
     // Translation sweep: strings that stayed in English
     "More": "その他",
     "Mode": "モード",
@@ -1270,6 +1273,7 @@ const I18N = {
   },
 
   ru: {
+    'JavaScript licence information': 'Сведения о лицензиях JavaScript',
     // Translation sweep: strings that stayed in English
     "More": "Ещё",
     "Mode": "Режим",
